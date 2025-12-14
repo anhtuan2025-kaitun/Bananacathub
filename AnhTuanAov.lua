@@ -125,14 +125,14 @@ local function StartupNotify()
 	Icon.Size = UDim2.new(0,52,0,52)
 	Icon.Position = UDim2.new(0,14,0.5,-26)
 	Icon.BackgroundTransparency = 1
-	Icon.Image = "rbxassetid://133049444168080"
+	Icon.Image = "rbxassetid://102584577109205"
 	Icon.Parent = N
 
 	local T = Instance.new("TextLabel")
 	T.Size = UDim2.new(1,-90,0,30)
 	T.Position = UDim2.new(0,80,0,10)
 	T.BackgroundTransparency = 1
-	T.Text = "Super kaitun banana"
+	T.Text = "Aov Notify"
 	T.Font = Enum.Font.GothamBold
 	T.TextSize = 18
 	T.TextXAlignment = Enum.TextXAlignment.Left
@@ -146,7 +146,7 @@ local function StartupNotify()
 	M.TextWrapped = true
 	M.TextXAlignment = Enum.TextXAlignment.Left
 	M.TextYAlignment = Enum.TextYAlignment.Top
-	M.Text = "Dang khoi dong..."
+	M.Text = "Đang khởi động...."
 	M.Font = Enum.Font.Gotham
 	M.TextSize = 14
 	M.TextColor3 = Color3.fromRGB(220,220,220)
